@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Caches
+.vite/
+.eslintcache
+*.tsbuildinfo
+
+# Tests (Vitest, Playwright)
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Local project documentation
+/CLAUDE.md
+/ARCHITECTURE.md
+/PROJECT.md
+/docs/
+
+# Claude Code local files
+.claude/
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
